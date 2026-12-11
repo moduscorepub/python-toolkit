@@ -1,0 +1,40 @@
+# Bytecode and Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS and editor metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+
+# Credentials and local environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Data exports, staging outputs, and local databases (never stage real records)
+*.csv
+*.tsv
+*.jsonl
+*.ndjson
+*.parquet
+*.xlsx
+*.xls
+*.sqlite
+*.sqlite3
+*.db
+data/
+exports/
+staging/
+out/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.Codex/
